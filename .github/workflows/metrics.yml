@@ -1,12 +1,10 @@
 # Redraws the cards in metrics/ with lowlighter/metrics once a day.
-# Needs a repository secret named METRICS_TOKEN: a personal access token that can read public data.
+# It needs a repository secret named METRICS_TOKEN, a personal access token that can read public data.
+# The daily schedule is off until that secret exists. To turn it on, add the secret and put this line under "on:"
+#   schedule: [{cron: "0 3 * * *"}]
 name: Metrics
 on:
-  schedule: [{cron: "0 3 * * *"}]
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [.github/workflows/metrics.yml]
 
 permissions:
   contents: write

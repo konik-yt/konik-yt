@@ -19,4 +19,4 @@ I build Windows tools, websites and C++ programs. Right now I work on [Downy](ht
 
 <br clear="both">
 
-<sub>A GitHub Action redraws these cards every day with [lowlighter/metrics](https://github.com/lowlighter/metrics).</sub>
+<sub>These cards were made with [lowlighter/metrics](https://github.com/lowlighter/metrics).</sub>
